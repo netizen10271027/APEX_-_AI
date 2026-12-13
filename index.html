@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090711">
+  <title>APEX AI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="APEX AI">
+      <span class="brand-mark"><span>A</span><i></i></span>
+      <span class="brand-name">APEX <b>AI</b><small>INTELLIGENCE, REDEFINED</small></span>
+    </a>
+    <nav class="main-nav">
+      <a href="#home" class="active">خانه</a><a href="#features">امکانات</a><a href="#workspace">دستیار هوشمند</a>
+    </nav>
+    <a class="top-cta" href="#workspace">شروع گفتگو <span>↗</span></a>
+    <button class="mobile-menu" id="mobileMenu" aria-label="باز کردن منو">☰</button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse-dot"></span> نسل جدید هوش مصنوعی در دسترس تو</div>
+        <h1>فقط سؤال نپرس؛<br><span>فراتر برو.</span></h1>
+        <p>تقدیم به ممد</p>
+        <div class="hero-actions">
+          <a class="primary-btn" href="#workspace">شروع رایگان <span>↗</span></a>
+          <a class="secondary-btn" href="#features"> امکانات <span>⌄</span></a>
+        </div>
+        <div class="hero-meta"><span><i class="tiny-check">✓</i> بدون ثبت‌نام</span><span><i class="tiny-check">✓</i> محیط ساده و سریع</span><span><i class="tiny-check">✓</i> فارسی و انگلیسی</span></div>
+      </div>
+      <div class="hero-art" aria-label="نشان گرافیکی APEX AI">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="core-glow"></div>
+        <div class="apex-emblem"><div class="emblem-a">A</div><div class="emblem-cut"></div></div>
+        <div class="float-chip chip-top"><span class="chip-icon">✦</span> هوشمندتر فکر کن</div>
+        <div class="float-chip chip-bottom"><span class="status-light"></span> APEX در دسترس است</div>
+        <div class="art-caption">THINK BEYOND LIMITS <span>01 / 03</span></div>
+      </div>
+    </section>
+
+    <section class="feature-section" id="features">
+      <div class="section-heading"><div><div class="eyebrow">قدرت در دستان تو</div><h2>یک دستیار، <span>بی‌نهایت امکان</span></h2></div><p>ابزارهایی برای فکر کردن، ساختن و کشف کردن؛ همه در یک فضای یکپارچه.</p></div>
+      <div class="feature-grid">
+        <article class="feature-card"><div class="feature-icon purple">✧</div><div class="feature-number">01</div><h3>گفت‌وگوی هوشمند</h3><p>برای سؤال‌ها، ایده‌ها و حل مسئله‌ها گفت‌وگو کن.</p><span class="card-arrow">↗</span></article>
+        <article class="feature-card"><div class="feature-icon blue">▧</div><div class="feature-number">02</div><h3>تحلیل تصویر</h3><p>تصویرت را ارسال کن و درباره محتوایش سؤال بپرس.</p><span class="card-arrow">↗</span></article>
+        <article class="feature-card"><div class="feature-icon violet">⌘</div><div class="feature-number">03</div><h3>کمک در ساخت محتوا</h3><p>برای نوشتن، برنامه‌نویسی و ایده‌پردازی کمک بگیر.</p><span class="card-arrow">↗</span></article>
+        <article class="feature-card"><div class="feature-icon cyan">⇄</div><div class="feature-number">04</div><h3>دو زبانه</h3><p>به فارسی یا انگلیسی بنویس و پاسخ بگیر.</p><span class="card-arrow">↗</span></article>
+      </div>
+    </section>
+
+    <section class="workspace-section" id="workspace">
+      <div class="section-heading workspace-heading"><div><div class="eyebrow">APEX WORKSPACE</div><h2>وقتشه <span>شروع کنیم.</span></h2></div><p>پیامت را بنویس یا یک تصویر انتخاب کن.</p></div>
+      <div class="workspace">
+        <aside class="chat-sidebar">
+          <div class="sidebar-top"><div class="mini-brand"><span class="mini-mark">A</span> APEX AI</div><span class="online-pill"><i></i> آنلاین</span></div>
+          <button class="new-chat" id="newChat"><span>＋</span> گفت‌وگوی جدید</button>
+          <div class="sidebar-label">فضای کاری</div>
+          <div class="side-item selected"><span>◈</span> دستیار هوشمند</div>
+          <div class="side-item"><span>▧</span> تحلیل تصویر</div>
+          <div class="sidebar-bottom"><div class="avatar">A</div><div><b>APEX AI</b><small>نسخه آزمایشی</small></div><span class="side-dots">•••</span></div>
+        </aside>
+        <div class="chat-main">
+          <div class="chat-topline"><div><span class="live-dot"></span><b>دستیار APEX</b><small>آماده پاسخ‌گویی</small></div><button id="clearChat" class="clear-btn">پاک کردن گفتگو ↺</button></div>
+          <div class="messages" id="messages">
+            <div class="welcome-message" id="welcomeMessage">
+              <div class="welcome-symbol">A<span>✦</span></div>
+              <div class="welcome-kicker">WELCOME TO APEX</div>
+              <h3>امروز چه چیزی <span>می‌سازیم؟</span></h3>
+              <p>هر چیزی در ذهنته بپرس؛ از یک سؤال ساده تا یک ایده بزرگ.</p>
+              <div class="suggestions">
+                <button class="suggestion" data-prompt="برای من یک ایده خلاقانه برای ساخت سایت پیشنهاد بده.">✧ ایده‌پردازی خلاقانه</button>
+                <button class="suggestion" data-prompt="مفهوم هوش مصنوعی را ساده توضیح بده.">⌘ یادگیری و توضیح</button>
+                <button class="suggestion" data-prompt="در نوشتن یک برنامه ساده کمکم کن.">▣ کمک در برنامه‌نویسی</button>
+              </div>
+            </div>
+          </div>
+          <div class="composer-wrap">
+            <div class="image-preview" id="imagePreview" hidden><span id="imageName"></span><button id="removeImage" aria-label="حذف تصویر">×</button></div>
+            <form class="composer" id="chatForm">
+              <label class="attach-btn" for="imageInput" title="انتخاب تصویر">＋</label>
+              <input id="imageInput" type="file" accept="image/*" hidden>
+              <textarea id="promptInput" rows="1" placeholder="پیامت را اینجا بنویس..." autocomplete="off"></textarea>
+              <button class="send-btn" id="sendButton" type="submit" aria-label="ارسال پیام">↑</button>
+            </form>
+            <div class="composer-note">APEX AI ممکن است اشتباه کند؛ پاسخ‌های مهم را بررسی کن. <span>گفتگو با بارگذاری دوباره صفحه پاک می‌شود.</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer><a class="footer-brand" href="#"><span class="mini-mark">A</span> APEX AI</a><span>ساخته شده برای فراتر رفتن از محدودیت‌ها.</span><span>© 2026 APEX AI</span></footer>
+  <script src="app.js"></script>
+</body>
+</html>
